@@ -49,8 +49,8 @@ a:focus-visible, button:focus-visible, input:focus-visible {outline: 3px solid #
 .bio {padding-bottom: 27px}
 .title {font: 500 1.38rem/1.45 var(--sans); letter-spacing: -.02em; color: var(--ink)}
 .affiliation {font-size: 1.16rem; line-height: 1.58; margin-top: 3px; letter-spacing: -.01em}
-.contact {margin-top: 23px; gap: 24px; flex-wrap: wrap}
-.contact > * {gap: 8px; font-size: 1.02rem}
+.contact {margin-top: 20px; flex-direction: column; align-items: flex-start; gap: 5px}
+.contact > * {gap: 8px; font-size: 1.02rem; text-wrap: balance}
 .contact .icon {color: var(--link)}
 .profiles {gap: 18px 26px; flex-wrap: wrap; font-size: 1rem; font-weight: 540; margin-top: 24px}
 .portrait > a {display: block; border-radius: 9px; overflow: hidden}
@@ -151,7 +151,7 @@ dialog img {display: block; max-width: 100%; height: auto; width: auto; margin: 
   .hero h1 {font-size: 5.65vw; margin-bottom: 19px}
   .title {font-size: 1.23rem}
   .affiliation {font-size: 1.04rem}
-  .contact {gap: 14px; margin-top: 19px}
+  .contact {margin-top: 17px}
   .profiles {gap: 16px; margin-top: 18px}
   .contact > *, .profiles {font-size: .94rem}
   .home-grid {column-gap: 6%}
@@ -207,7 +207,7 @@ dialog img {display: block; max-width: 100%; height: auto; width: auto; margin: 
   footer .wrap {padding-block: 20px}
 }
 @media (max-width: 410px) {
-  .profiles, .contact {gap: 9px 14px}
+  .profiles {gap: 9px 14px}
   .profiles {font-size: .88rem}
   .contact > * {font-size: .92rem; gap: 6px}
   .affiliation {font-size: .95rem}
