@@ -1,0 +1,225 @@
+:root {
+  --ink: #152f49;
+  --body: #2c4156;
+  --link: #155d9c;
+  --muted: #50677f;
+  --rule: #d8e2ed;
+  --wash: #f3f8fc;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+}
+* {box-sizing: border-box}
+[hidden] {display: none !important}
+html {scroll-padding-top: 20px; -webkit-text-size-adjust: 100%}
+body {margin: 0; font: 17px/1.65 var(--sans); color: var(--body); background: #fff; -webkit-font-smoothing: antialiased}
+::selection {background: #c8e5fa}
+.wrap {width: min(1100px, 86%); margin-inline: auto}
+h1, h2, h3, p, ul, ol, dl, figure, dd {margin: 0}
+h1, h2 {font: 400 3.9rem/1.1 var(--serif); letter-spacing: -.035em; color: var(--ink); text-wrap: balance}
+h2 {font-size: 2.14rem; letter-spacing: -.025em; margin-bottom: 24px}
+h3 {font-size: 1.14rem; font-weight: 560; line-height: 1.42; letter-spacing: -.012em; color: var(--ink)}
+p + p {margin-top: 14px}
+a {color: var(--link); text-decoration: none; text-underline-offset: .22em; text-decoration-thickness: 1px}
+a:hover, p a, dd a, .plain a, figcaption a {text-decoration-line: underline}
+a:hover {color: #0a3766}
+a:focus-visible, button:focus-visible, input:focus-visible {outline: 3px solid #609dde; outline-offset: 4px}
+.icon {vertical-align: -.17em; width: 1.18em; height: 1.18em; flex-shrink: 0}
+.up {width: .91em; height: .91em; vertical-align: -.05em; stroke-width: 2; margin-left: -.06em}
+.go, .back {width: 1.1em; height: 1.1em; vertical-align: -.15em; margin-left: .12em}
+.skip {position: absolute; top: -100px; z-index: 10; background: white; padding: 4px 12px}
+.skip:focus {top: 4px}
+.site-head {border-bottom: 1px solid var(--rule)}
+.site-head .wrap, .site-head nav, .brand, .contact, .contact > *, .profiles, footer .wrap, footer .wrap div, .tools, .tools nav, .search-field {display: flex; align-items: center}
+.site-head .wrap, .tools, footer .wrap {justify-content: space-between}
+.site-head .wrap {height: 80px}
+.brand {gap: 10px; color: var(--ink); font: 2.15rem/1 var(--serif); letter-spacing: -.08em}
+.brand:hover {text-decoration: none}
+.brand img {display: block; margin-top: 3px}
+.site-head nav {gap: clamp(24px,3vw,43px)}
+.site-head nav a {color: var(--ink); position: relative; font-weight: 500; font-size: 1rem; line-height: 2.4; text-decoration: none}
+.site-head nav .paw {font-size: .94em; margin-right: 2px}
+.site-head nav a:hover, .site-head nav a[aria-current] {color: var(--link)}
+.site-head nav a[aria-current]::after {content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; background: currentColor}
+
+/* Profile and the five sample paths along the shoreline */
+.hero, .intro {background: linear-gradient(180deg,#f8fbfe,var(--wash)); position: relative; isolation: isolate; border-bottom: 1px solid var(--rule)}
+.hero::after, .intro::after {content: ""; position: absolute; z-index: -1; inset: auto 0 0; height: 95px; background: url(paths.svg) center bottom / 100% 100% no-repeat}
+.hero .wrap {display: grid; grid-template-columns: 1fr 49%; align-items: center; gap: 4%; padding-block: 62px 81px}
+.hero h1 {font-size: clamp(3.2rem,5.25vw,4.65rem); line-height: 1.06; margin: 0 0 22px; letter-spacing: -.033em; word-spacing: .035em}
+.bio {padding-bottom: 27px}
+.title {font: 500 1.38rem/1.45 var(--sans); letter-spacing: -.02em; color: var(--ink)}
+.affiliation {font-size: 1.16rem; line-height: 1.58; margin-top: 3px; letter-spacing: -.01em}
+.contact {margin-top: 23px; gap: 24px; flex-wrap: wrap}
+.contact > * {gap: 8px; font-size: 1.02rem}
+.contact .icon {color: var(--link)}
+.profiles {gap: 18px 26px; flex-wrap: wrap; font-size: 1rem; font-weight: 540; margin-top: 24px}
+.portrait > a {display: block; border-radius: 9px; overflow: hidden}
+.portrait img {display: block; width: 100%; height: auto; aspect-ratio: 1.81; object-fit: cover}
+.portrait figcaption {display: flex; justify-content: end; margin-top: 10px}
+.portrait figcaption a {color: var(--muted); font-size: .91rem; display: inline-flex; align-items: center; gap: 7px; text-decoration: none}
+.portrait figcaption a:hover {color: var(--link); text-decoration: underline}
+.portrait .paw {font-size: .96em}
+.home-grid {display: grid; grid-template-columns: 1fr 1fr; gap: 50px 9%; padding-block: 56px 52px}
+.home-grid section:nth-child(n+3) {border-top: 1px solid var(--rule); padding-top: 42px}
+.home-grid p, .about p {font-size: 1.04rem; line-height: 1.6}
+.home-grid h3 + p {margin-top: 5px}
+.home-grid p a, .home-grid h3 a {color: var(--link)}
+.interests {list-style: none; padding: 0; display: grid; gap: 15px}
+.interests li {display: flex; align-items: center; gap: 16px; line-height: 1.5}
+.plot {width: 52px; height: 28px; background: center/contain no-repeat; flex: none}
+.plot-0 {background-image: url(topic0.svg)}
+.plot-1 {background-image: url(topic1.svg)}
+.plot-2 {background-image: url(topic2.svg)}
+.plot-3 {background-image: url(topic3.svg)}
+.more {display: inline-block; margin-top: 24px; font-size: 1rem; font-weight: 560}
+.kicker {font-size: .79rem; color: var(--muted); text-transform: uppercase; font-weight: 620; line-height: 1.4; letter-spacing: .075em; margin-bottom: 5px}
+.event + .event {border-top: 1px solid var(--rule); margin-top: 19px; padding-top: 18px}
+.about {border-top: 1px solid var(--rule); padding-block: 43px 60px}
+.about p {max-width: 76ch}
+.about .quote {font: italic 1.23rem/1.6 var(--serif); color: var(--muted)}
+footer {border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem}
+footer .wrap, footer .wrap div {flex-wrap: wrap; gap: 12px 28px}
+footer .wrap {padding-block: 25px}
+footer a {color: var(--muted)}
+.dot {margin: 0 5px}
+
+/* Inner pages */
+.intro .wrap {padding-block: 56px 62px}
+.intro::after {opacity: .7; height: 90px; left: 45%; mask-image: linear-gradient(to right,transparent,black)}
+.intro h1 {max-width: 24ch; font-size: clamp(2.6rem,4.6vw,3.65rem)}
+.intro p {margin-top: 16px; font-size: 1.12rem; max-width: 74ch}
+.crumb {display: inline-block; font-size: .97rem; margin-bottom: 23px}
+.crumb .icon {margin-right: 5px}
+.narrow, .library {padding-block: 54px 84px}
+.narrow {max-width: 920px}
+.narrow section + section {margin-top: 46px; padding-top: 40px; border-top: 1px solid var(--rule)}
+.narrow p {max-width: 75ch}
+.narrow ul.plain {padding-left: 1.4em; margin: 16px 0}
+.narrow ul.plain li {padding-block: 4px}
+.details {display: grid; grid-template-columns: 155px 1fr; gap: 13px 18px; margin-bottom: 20px}
+dt {font-weight: 580; color: var(--ink)}
+.with-map {display: grid; grid-template-columns: 1fr 230px; gap: 30px; align-items: start}
+.with-map img {max-width: 100%; height: auto; border-radius: 5px}
+.courses ul {padding: 0; list-style: none}
+.courses li {display: flex; justify-content: space-between; align-items: baseline; gap: 4px 26px; padding-block: 14px}
+.courses li + li {border-top: 1px solid #e4eaf0}
+.courses li a {font-weight: 540}
+.courses small {color: var(--muted); font-size: .94rem; flex: none; max-width: 40%; text-align: right}
+.courses h2 {margin-bottom: 14px}
+.courses li p {font-size: .95rem; margin-top: 5px}
+.courses p + ul {margin-top: 22px}
+.library {padding-top: 0; max-width: 1010px}
+.tools {gap: 18px; flex-wrap: wrap; padding: 30px 0; border-bottom: 1px solid var(--rule)}
+.tools nav {gap: 26px; font-size: 1rem; font-weight: 540}
+.search-field {position: relative; color: var(--muted)}
+.search-field .icon {position: absolute; left: 12px}
+.search-field input {appearance: none; background: #fff; border: 1px solid #b8cad9; border-radius: 7px; padding: 10px 14px 10px 42px; width: 275px; max-width: 100%; font: 1rem var(--sans); color: var(--body)}
+#status {margin-top: 22px}
+.library section {margin-top: 46px}
+.library h2 {margin-bottom: 20px}
+.papers {list-style: none; padding: 0}
+.papers li {position: relative; padding: 21px 0 21px 53px; border-bottom: 1px solid var(--rule)}
+.papers li:first-child {padding-top: 5px}
+.papers li::before {content: attr(data-number) "."; width: 34px; text-align: right; position: absolute; left: 0; font: 1.15rem/1.42 var(--serif); color: var(--muted)}
+.papers h3, #thesis h3 {font-size: 1.16rem; font-weight: 560}
+.papers p, #thesis p {font-size: 1rem; margin-top: 5px; line-height: 1.5}
+.papers .journal {color: var(--muted); font: italic 1.03rem/1.55 var(--serif)}
+.papers .note {border-left: 2px solid #83adc9; padding-left: 14px; margin-top: 12px}
+.preprint-link {display: inline-block; font-size: .92rem; margin-top: 5px}
+.douby .intro::after {left: 70%}
+.gallery {display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 34px 24px; padding-block: 50px 75px}
+.photo {display: block; border-radius: 7px; overflow: hidden; cursor: zoom-in}
+.gallery img {display: block; width: 100%; aspect-ratio: 1.12; height: auto; object-fit: cover; transition: transform .22s ease-out}
+.photo:hover img {transform: scale(1.035)}
+.gallery figcaption {line-height: 1.5; font-size: .97rem; margin-top: 11px}
+html:has(dialog[open]) {overflow: hidden}
+dialog {max-height: 96dvh; width: min(96vw,1050px); max-width: 96vw; padding: 0; background: transparent; border: none; color: white}
+dialog::backdrop {background: #081725f5}
+.view-top, .view-middle {display: flex; align-items: center; justify-content: space-between; gap: 12px}
+.view-top {margin-bottom: 10px; padding-left: 10px}
+dialog button {width: 46px; height: 46px; flex-shrink: 0; background: none; border: 1px solid #ffffff61; border-radius: 50%; font-size: 1.4rem; color: white; cursor: pointer}
+dialog button:hover {background: #ffffff30}
+dialog img {display: block; max-width: 100%; height: auto; width: auto; margin: auto; max-height: 70dvh; object-fit: contain; border-radius: 5px}
+#caption {text-align: center; margin: 14px auto; max-width: 65ch; line-height: 1.5; min-height: 1.5em}
+#caption a {color: #d1e9ff}
+
+@media (max-width: 1000px) {
+  .wrap {width: 90%}
+  .hero .wrap {grid-template-columns: 1fr 47%; gap: 3%; padding-block: 50px 67px}
+  .hero::after {height: 72px}
+  .bio {padding-bottom: 0}
+  .hero h1 {font-size: 5.65vw; margin-bottom: 19px}
+  .title {font-size: 1.23rem}
+  .affiliation {font-size: 1.04rem}
+  .contact {gap: 14px; margin-top: 19px}
+  .profiles {gap: 16px; margin-top: 18px}
+  .contact > *, .profiles {font-size: .94rem}
+  .home-grid {column-gap: 6%}
+  .interests li {gap: 12px}
+  .plot {width: 40px}
+  .with-map {grid-template-columns: 1fr 180px; gap: 20px}
+}
+@media (max-width: 760px) {
+  .wrap {width: min(89%,590px)}
+  .site-head .wrap {flex-direction: column; height: auto; gap: 6px; padding-block: 13px 10px}
+  .site-head nav {justify-content: space-between; width: 100%; gap: 0}
+  .site-head nav a {font-size: clamp(.83rem,3.65vw,1rem)}
+  .site-head nav .paw {margin-right: 0; font-size: .88em}
+  .brand {font-size: 1.8rem}
+  .brand img {width: 61px; height: 27px}
+  .hero .wrap {display: flex; flex-direction: column; align-items: stretch; gap: 28px; padding-block: 34px 41px}
+  .hero h1 {font-size: clamp(2.5rem,11.3vw,3.6rem); margin-bottom: 14px}
+  .title {font-size: 1.18rem}
+  .affiliation {font-size: 1rem; margin-top: 2px}
+  .profiles {column-gap: 20px}
+  .hero::after {height: 58px; background-size: 165% 100%; mask-image: linear-gradient(60deg,black 40%,transparent 66%)}
+  .portrait figcaption {margin-top: 8px}
+  .portrait figcaption a {font-size: .85rem}
+  h2 {font-size: 1.88rem; margin-bottom: 20px}
+  body, .home-grid p, .about p {font-size: 1rem}
+  .home-grid {display: block; padding-block: 34px}
+  .home-grid section + section {border-top: 1px solid var(--rule); margin-top: 32px; padding-top: 32px}
+  .interests {gap: 12px}
+  .about {padding-block: 32px 40px}
+  .intro .wrap {padding-block: 36px 50px}
+  .intro p {font-size: 1.04rem}
+  .intro::after, .douby .intro::after {left: 14%; height: 52px}
+  .narrow {padding-block: 36px 50px}
+  .with-map {display: block}
+  .with-map img {margin-block: 8px}
+  .details {display: block}
+  .details dt {margin-top: 13px}
+  .courses li {display: block}
+  .courses small {display: block; max-width: none; text-align: left; margin-top: 3px}
+  .tools {padding-block: 22px}
+  .tools nav {gap: 18px; font-size: .93rem}
+  .search-field, .search-field input {width: 100%}
+  .library section {margin-top: 34px}
+  .papers li {padding-left: 32px}
+  .papers li::before {text-align: left; font-size: 1rem}
+  .papers h3, #thesis h3 {font-size: 1.06rem}
+  .gallery {grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px 14px; padding-block: 32px}
+  .gallery figcaption {font-size: .88rem}
+  .gallery img {aspect-ratio: .95}
+  .view-middle {gap: 4px}
+  .view-middle button {width: 35px; height: 45px; border: none}
+  #caption {padding-inline: 14px}
+  footer .wrap {padding-block: 20px}
+}
+@media (max-width: 410px) {
+  .profiles, .contact {gap: 9px 14px}
+  .profiles {font-size: .88rem}
+  .contact > * {font-size: .92rem; gap: 6px}
+  .affiliation {font-size: .95rem}
+  .plot {width: 33px}
+}
+@media (max-width: 360px) {
+  .site-head nav .paw {display: none}
+  .profiles {gap: 8px; font-size: .83rem}
+  .gallery {grid-template-columns: 1fr}
+  .gallery img {aspect-ratio: auto}
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery img {transition: none}
+  .photo:hover img {transform: none}
+}
